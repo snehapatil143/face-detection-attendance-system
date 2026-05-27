@@ -1,0 +1,277 @@
+/* Professional SaaS Design System */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+    /* Brand Palette - Deep Indigo & Vibrant Blue */
+    --primary-50: #eef2ff;
+    --primary-100: #e0e7ff;
+    --primary-500: #6366f1;
+    /* Indigo */
+    --primary-600: #4f46e5;
+    --primary-700: #4338ca;
+
+    /* Slate Grays for Text/Backgrounds */
+    --slate-50: #f8fafc;
+    --slate-100: #f1f5f9;
+    --slate-200: #e2e8f0;
+    --slate-300: #cbd5e1;
+    --slate-500: #64748b;
+    --slate-700: #334155;
+    --slate-800: #1e293b;
+    --slate-900: #0f172a;
+
+    /* App Specifics */
+    --app-font: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+    --app-bg: var(--slate-50);
+    --app-card-bg: #ffffff;
+    --app-border: var(--slate-200);
+
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+
+    --radius-md: 0.5rem;
+    /* 8px */
+    --radius-lg: 0.75rem;
+    /* 12px */
+    --radius-xl: 1rem;
+    /* 16px */
+}
+
+/* Global Reset & Typography */
+html,
+body {
+    font-family: var(--app-font);
+    background-color: var(--app-bg);
+    color: var(--slate-800);
+    -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 600;
+    color: var(--slate-900);
+    letter-spacing: -0.025em;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-600);
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: var(--primary-700);
+}
+
+/* Modern Cards */
+.card {
+    background: var(--app-card-bg);
+    border: 1px solid var(--app-border);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.card-header {
+    background: transparent;
+    border-bottom: 1px solid var(--app-border);
+    padding: 1.25rem 1.5rem;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+/* Buttons */
+.btn {
+    font-weight: 500;
+    padding: 0.625rem 1.25rem;
+    border-radius: var(--radius-lg);
+    transition: all 0.2s;
+}
+
+.btn-primary {
+    background-color: var(--primary-600);
+    border-color: var(--primary-600);
+    box-shadow: 0 1px 2px 0 rgba(79, 70, 229, 0.4);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--primary-700);
+    border-color: var(--primary-700);
+    transform: translateY(-1px);
+}
+
+.btn-outline-secondary {
+    color: var(--slate-700);
+    border-color: var(--slate-300);
+}
+
+.btn-outline-secondary:hover {
+    background: var(--slate-50);
+    color: var(--slate-900);
+    border-color: var(--slate-400);
+}
+
+/* Forms */
+.form-control,
+.form-select {
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--slate-300);
+    padding: 0.75rem 1rem;
+    font-size: 0.95rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary-500);
+    box-shadow: 0 0 0 4px var(--primary-100);
+}
+
+.form-label {
+    font-weight: 500;
+    color: var(--slate-700);
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Tables */
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: var(--slate-50);
+    color: var(--slate-500);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid var(--app-border);
+}
+
+.table tbody td {
+    padding: 1rem 1.5rem;
+    color: var(--slate-700);
+    border-bottom: 1px solid var(--slate-200);
+    font-size: 0.95rem;
+}
+
+.table-hover tbody tr:hover {
+    background-color: var(--primary-50);
+}
+
+/* Badges */
+.badge {
+    padding: 0.4em 0.8em;
+    font-weight: 600;
+    border-radius: 999px;
+    letter-spacing: 0.025em;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(255, 255, 255, 0.8) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--app-border);
+}
+
+.navbar-brand {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+    color: var(--slate-900);
+    font-size: 1.25rem;
+}
+
+.nav-link {
+    color: var(--slate-500);
+    font-weight: 500;
+    padding: 0.5rem 1rem !important;
+    border-radius: var(--radius-md);
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--primary-600);
+    background: var(--primary-50);
+}
+
+/* Stat Cards */
+.stat-card {
+    border: none;
+    background: #fff;
+}
+
+.stat-card .icon-wrap {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-xl);
+    display: grid;
+    place-items: center;
+    font-size: 1.25rem;
+}
+
+.stat-blue .icon-wrap {
+    background: var(--primary-100);
+    color: var(--primary-600);
+}
+
+.stat-green .icon-wrap {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.stat-purple .icon-wrap {
+    background: #f3e8ff;
+    color: #9333ea;
+}
+
+/* Login/Hero Specifics */
+.hero-badge {
+    background: var(--primary-100);
+    color: var(--primary-700);
+    font-weight: 600;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Dark Mode Overrides (Bootstrap 'data-bs-theme="dark"') */
+[data-bs-theme="dark"] {
+    --app-bg: #0f172a;
+    --app-card-bg: #1e293b;
+    --app-border: #334155;
+    --slate-800: #e2e8f0;
+    --slate-900: #f8fafc;
+    --slate-700: #94a3b8;
+    --slate-500: #64748b;
+}
+
+[data-bs-theme="dark"] .navbar {
+    background: rgba(30, 41, 59, 0.8) !important;
+}
+
+[data-bs-theme="dark"] .table thead th {
+    background: #1e293b;
+    color: #94a3b8;
+}
+
+[data-bs-theme="dark"] .table-hover tbody tr:hover {
+    background-color: #334155;
+}
